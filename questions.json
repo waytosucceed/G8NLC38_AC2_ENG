@@ -1,0 +1,112 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Which of the following sentences <b>uses commas correctly</b>?",
+    "options": [
+      "The committee included scientists, engineers and, mathematicians who specialised in propulsion.",
+      "The committee included scientists engineers, and mathematicians who specialised in propulsion.",
+      "The committee included scientists, engineers, and mathematicians who specialised in propulsion.",
+      "The committee, included scientists, engineers, and mathematicians who specialized in propulsion."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Which of the following sentences <b><u>incorrectly</u> uses a comma</b>?",
+    "options": [
+      "Although he was exhausted, he agreed to attend the briefing.",
+      "She designed the spacecraft, and launched it with great precision.",
+      "They observed the anomaly, recorded the data, and submitted their report.",
+      "Before the countdown began, the engineers conducted one final systems check."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "In the following sentence, which punctuation mark is not needed?<br><b>He studied every manual available: adjusted every component with care, and tested each system; however, the engine still failed to ignite.</b>",
+    "options": [
+      "The colon (:)",
+      "The comma (,)",
+      "The semicolon (;)",
+      "None — all punctuation is used correctly."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Which of the following <b>correctly uses a semicolon</b>?",
+    "options": [
+      "The results were conclusive; therefore the experiment was repeated to confirm the data.",
+      "The results were conclusive; the experiment was repeated to confirm the data.",
+      "The results were conclusive, the experiment was repeated to confirm the data.",
+      "The results were conclusive: the experiment was repeated to confirm the data."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Read the sentence below. Which of the following <b><u>revisions uses punctuation correctly</u></b>?<br><b>Dr Keller who led the team was experienced in orbital mechanics and astrophysics she had studied both extensively.</b>",
+    "options": [
+      "Dr Keller, who led the team, was experienced in orbital mechanics and astrophysics; she had studied both extensively.",
+      "Dr Keller who led the team was experienced in orbital mechanics and astrophysics, she had studied both extensively.",
+      "Dr Keller who led the team, was experienced in orbital mechanics and astrophysics: she had studied both extensively.",
+      "Dr Keller, who led the team was experienced in orbital mechanics and astrophysics; she had studied both extensively."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Which of the following sentences <b><u>misuses</u> a semicolon</b>?",
+    "options": [
+      "The storm intensified rapidly; the launch was postponed until further notice.",
+      "The team gathered their notes; and began analysing the results late into the night.",
+      "The researchers were cautious; they had encountered errors in previous trials.",
+      "Communication was lost momentarily; however, the signal returned quickly."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Which of the following sentences <b>correctly uses a colon to introduce a quotation</b>?",
+    "options": [
+      "The technician said: \"We are ready to initiate the countdown.\"",
+      "The technician said, \"We are ready to initiate the countdown.\"",
+      "The technician: said, \"We are ready to initiate the countdown.\"",
+      "The technician said — \"We are ready to initiate the countdown.\""
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Which sentence <b>uses commas correctly</b>?",
+    "options": [
+      "The spacecraft was sleek, aerodynamic and efficient.",
+      "The spacecraft was sleek aerodynamic, and efficient.",
+      "The spacecraft was sleek, aerodynamic, and efficient.",
+      "The spacecraft was sleek and, aerodynamic, and efficient."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Which of the following sentences contains a <b>punctuation error involving a non-restrictive element?</b>",
+    "options": [
+      "The engineer who designed the prototype worked for a private agency.",
+      "The engineer, who designed the prototype, worked for a private agency.",
+      "The engineer, skilled in robotics, was offered a leadership role.",
+      "The engineer, exhausted from testing, left the lab early."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Read the sentence and choose the <b>best revision with correct punctuation:</b><br><b>No one doubted her expertise she had managed similar missions before and had never failed.</b>",
+    "options": [
+      "No one doubted her expertise: she had managed similar missions before and had never failed.",
+      "No one doubted her expertise, she had managed similar missions before and had never failed.",
+      "No one doubted her expertise; she had managed similar missions before and had never failed.",
+      "No one doubted her expertise she had managed similar missions before, and had never failed."
+    ],
+    "correct": 2
+  }
+]
